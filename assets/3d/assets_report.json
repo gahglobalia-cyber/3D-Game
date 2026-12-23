@@ -1,0 +1,98 @@
+{
+  "characters/chai_commander.glb": {
+    "kb": 1502,
+    "tris": 8018,
+    "meshes": 2,
+    "bones": 38,
+    "actions": [
+      "aim_bow",
+      "angry",
+      "defeat",
+      "fall_down",
+      "greeting",
+      "happy",
+      "hit_reaction",
+      "hold_bow",
+      "idle",
+      "laughing",
+      "look_around",
+      "pull_string",
+      "release_arrow",
+      "run",
+      "sad",
+      "stagger",
+      "surprised",
+      "talking",
+      "turn_left",
+      "turn_right",
+      "victory",
+      "walk"
+    ]
+  },
+  "characters/captain_curly.glb": {
+    "kb": 1552,
+    "tris": 8302,
+    "meshes": 2,
+    "bones": 38,
+    "actions": [
+      "aim_bow",
+      "angry",
+      "defeat",
+      "fall_down",
+      "greeting",
+      "happy",
+      "hit_reaction",
+      "hold_bow",
+      "idle",
+      "laughing",
+      "look_around",
+      "pull_string",
+      "release_arrow",
+      "run",
+      "sad",
+      "stagger",
+      "surprised",
+      "talking",
+      "turn_left",
+      "turn_right",
+      "victory",
+      "walk"
+    ]
+  },
+  "weapons/wooden_bow.glb": {
+    "kb": 41,
+    "tris": 1104
+  },
+  "weapons/arrow.glb": {
+    "kb": 13,
+    "tris": 400
+  },
+  "weapons/quiver.glb": {
+    "kb": 25,
+    "tris": 948
+  },
+  "environment/ground.glb": {
+    "kb": 398,
+    "tris": 3960
+  },
+  "environment/trees.glb": {
+    "kb": 555,
+    "tris": 7612
+  },
+  "environment/bushes.glb": {
+    "kb": 579,
+    "tris": 6874
+  },
+  "environment/rocks.glb": {
+    "kb": 153,
+    "tris": 1960
+  },
+  "environment/mountains.glb": {
+    "kb": 27,
+    "tris": 294
+  },
+  "effects/impact_effect.glb": {
+    "kb": 4,
+    "tris": 8
+  }
+}
