@@ -215,10 +215,10 @@ export class ArcherRig {
   }
 
   private updateCapsules(): void {
-    // Chai Commander proportions (1.86 m): head + hair + beard fit a sphere of r 0.19 whose
-    // centre is 0.18 m up the head bone; the waistcoat torso is ~0.34 m deep seen from the side.
-    this.point('head', 0.18, _a);
-    this.setCap(0, _a, _a, 0.19, 'head', 'head');
+    // Cartoon proportions (both archers, 1.92 m): the big head + hair + beard fit a sphere of
+    // r 0.22 whose centre is 0.21 m up the head bone; the torso is ~0.34 m deep seen from the side.
+    this.point('head', 0.21, _a);
+    this.setCap(0, _a, _a, 0.22, 'head', 'head');
     this.point('hips', -0.02, _a);
     this.point('neck', 0.02, _b);
     this.setCap(1, _a, _b, 0.17, 'body', 'spine');
@@ -226,14 +226,14 @@ export class ArcherRig {
     for (const s of ['L', 'R'] as const) {
       this.point(`upper_arm_${s}`, 0, _a);
       this.point(`forearm_${s}`, 0, _b);
-      this.setCap(i++, _a, _b, 0.085, 'limb', `upper_arm_${s}`);
-      this.point(`hand_${s}`, 0.09, _a);                 // big forearms + mitten fists
-      this.setCap(i++, _b, _a, 0.105, 'limb', `forearm_${s}`);
+      this.setCap(i++, _a, _b, 0.075, 'limb', `upper_arm_${s}`);
+      this.point(`hand_${s}`, 0.09, _a);                 // slim forearm down to the fist
+      this.setCap(i++, _b, _a, 0.065, 'limb', `forearm_${s}`);
       this.point(`thigh_${s}`, 0, _a);
       this.point(`shin_${s}`, 0, _b);
-      this.setCap(i++, _a, _b, 0.10, 'limb', `thigh_${s}`);
+      this.setCap(i++, _a, _b, 0.095, 'limb', `thigh_${s}`);
       this.point(`foot_${s}`, 0, _a);
-      this.setCap(i++, _b, _a, 0.085, 'limb', `shin_${s}`);
+      this.setCap(i++, _b, _a, 0.078, 'limb', `shin_${s}`);
     }
   }
 

@@ -35,8 +35,8 @@ The player picks one on the Home screen; the other becomes the rival.
 ├─ assets/characters/battlefield.blend    editable environment pieces
 ├─ assets/game_textures/                  env_palette.png, weapons_palette.png
 └─ rn-archer-viewer/assets/           ← WHAT THE GAME LOADS
-   ├─ 3d/characters/chai_commander.glb        2.2 MB · 31,880 tris · 38 bones · 22 clips (smooth style)
-   ├─ 3d/characters/captain_curly.glb         2.1 MB · 32,664 tris · same rig and 22 clips (smooth style)
+   ├─ 3d/characters/chai_commander.glb        2.5 MB · 38,640 tris · 38 bones · 22 clips (smooth cartoon style)
+   ├─ 3d/characters/captain_curly.glb         2.3 MB · 36,736 tris · same rig and 22 clips (smooth cartoon style)
    ├─ 3d/weapons/wooden_bow.glb       41 KB · 1,104 tris (2-bone rig: bow + string)
    ├─ 3d/weapons/arrow.glb            13 KB · 400 tris
    ├─ 3d/weapons/quiver.glb           25 KB · 948 tris
@@ -52,10 +52,16 @@ The player picks one on the Home screen; the other becomes the rival.
    └─ ui/home_hero.jpg                Home screen picture, rendered from the game GLBs
 ```
 
-Total: about 87.7k triangles for the whole battlefield. Both archers use the smooth style of
-`ref/chai_commander_smooth.glb`: rounded parts, smooth normals, and AO baked into a vertex colour. The game
-copies have one subdivision level, about 32k triangles each. The masters in `assets/3d/characters/<id>/`
-have two levels, like the reference, about 72k each.
+Total: about 98.5k triangles for the whole battlefield.
+
+Both archers use the smooth style of `ref/chai_commander_smooth.glb`: rounded parts, smooth normals, and AO
+baked into a vertex colour. On top of that they share the cartoon look of `ref/elder_character_project.zip`:
+- A big head with big ears and expressive eyes.
+- Slim arms, and hands with separate fingers.
+- Soft cloth folds.
+
+The game copies have one subdivision level, about 37 to 39k triangles each. The masters in
+`assets/3d/characters/<id>/` have two levels, about 83 to 87k each.
 
 ---
 
@@ -107,7 +113,7 @@ Run `./build_characters.sh build` and `./build_characters.sh game` afterwards, a
 ### Shapes
 
 - `chai_commander.py` / `captain_curly.py`: `build_head` (head, face, glasses, hair, beard), `build_torso` (waistcoat, kurta,
-  collar, buttons), `build_limbs` (sleeves, big forearms, mitten hands, pajama legs, sandals), `build_quiver`.
+  collar, buttons), `build_limbs` (slim sleeves and forearms, hands with separate fingers, pajama legs, sandals with toes), `build_quiver`.
 - Proportions are at the top of the file and in `bone_defs()`: `HEIGHT`, `HEAD_C`, `HEAD_R`, `GRIP_OFFSET`, `FINGER_R`.
 - Bow and arrow size: `weapons.py` → `BOW_HALF`, `BOW_BRACE`, `ARROW_LEN`.
 - Environment: `env.py` → `build_trees`, `build_bushes`, `build_rocks`, `build_mountains`.
