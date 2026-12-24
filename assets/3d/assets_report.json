@@ -1,7 +1,7 @@
 {
   "characters/chai_commander.glb": {
-    "kb": 1502,
-    "tris": 8018,
+    "kb": 2230,
+    "tris": 31880,
     "meshes": 2,
     "bones": 38,
     "actions": [
@@ -30,8 +30,8 @@
     ]
   },
   "characters/captain_curly.glb": {
-    "kb": 1552,
-    "tris": 8302,
+    "kb": 2171,
+    "tris": 32664,
     "meshes": 2,
     "bones": 38,
     "actions": [

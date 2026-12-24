@@ -1,7 +1,7 @@
 # Chai Commander: game introduction and details
 
 A turn-based 3D archery duel for Android and iOS, built with React Native, Expo and three.js.
-Two low-poly archers, Chai Commander and Captain Curly, stand 18 m apart on a meadow and take turns shooting arrows at each other.
+Two smooth-styled 3D archers, Chai Commander and Captain Curly, stand 18 m apart on a meadow and take turns shooting arrows at each other.
 You pick your archer on the Home screen; the other one is the rival. The duel is played in **landscape**.
 You pull back to aim, gravity bends every shot, and the first archer to reach 0 HP loses.
 

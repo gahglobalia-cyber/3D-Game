@@ -1,6 +1,6 @@
 # Chai Commander: 3D archery duel (React Native + Expo + three.js)
 
-A turn-based 3D archery duel. Pull back to aim, read the arc, and outshoot the rival. Pick Chai Commander or Captain Curly (two low-poly archers, 22 animations each); the duel is played in landscape.
+A turn-based 3D archery duel. Pull back to aim, read the arc, and outshoot the rival. Pick Chai Commander or Captain Curly (two smooth-styled 3D archers, 22 animations each); the duel is played in landscape.
 Every 3D asset is generated locally with Blender (see `../blender/scripts/archer`).
 
 | Doc | What |

@@ -35,8 +35,8 @@ The player picks one on the Home screen; the other becomes the rival.
 ├─ assets/characters/battlefield.blend    editable environment pieces
 ├─ assets/game_textures/                  env_palette.png, weapons_palette.png
 └─ rn-archer-viewer/assets/           ← WHAT THE GAME LOADS
-   ├─ 3d/characters/chai_commander.glb        1.5 MB · 8,018 tris · 38 bones · 22 clips
-   ├─ 3d/characters/captain_curly.glb         1.5 MB · 8,302 tris · same rig and 22 clips
+   ├─ 3d/characters/chai_commander.glb        2.2 MB · 31,880 tris · 38 bones · 22 clips (smooth style)
+   ├─ 3d/characters/captain_curly.glb         2.1 MB · 32,664 tris · same rig and 22 clips (smooth style)
    ├─ 3d/weapons/wooden_bow.glb       41 KB · 1,104 tris (2-bone rig: bow + string)
    ├─ 3d/weapons/arrow.glb            13 KB · 400 tris
    ├─ 3d/weapons/quiver.glb           25 KB · 948 tris
@@ -52,7 +52,10 @@ The player picks one on the Home screen; the other becomes the rival.
    └─ ui/home_hero.jpg                Home screen picture, rendered from the game GLBs
 ```
 
-Total: about 39.5k triangles for the whole battlefield.
+Total: about 87.7k triangles for the whole battlefield. Both archers use the smooth style of
+`ref/chai_commander_smooth.glb`: rounded parts, smooth normals, and AO baked into a vertex colour. The game
+copies have one subdivision level, about 32k triangles each. The masters in `assets/3d/characters/<id>/`
+have two levels, like the reference, about 72k each.
 
 ---
 
@@ -148,7 +151,7 @@ all 22 actions) or `assets/characters/battlefield.blend`. To make a game GLB by 
 | The nocked arrow mesh is named **`NockedArrow`** | It is hidden on release and shown again after the shot |
 | Clip names as in `ARCHER_CLIPS` (`greeting hold_bow pull_string aim_bow release_arrow hit_reaction stagger fall_down defeat victory happy laughing …`) | The state machine plays them by name |
 | `arrow.glb` has its nock at the origin and its tip toward −Y in Blender | The game points it along the flight direction |
-| One material + one palette texture per GLB, Closest filtering | Few draw calls, crisp flat colours, small files |
+| One material + one palette texture per GLB, Closest filtering (characters: × the baked-AO vertex colour `COLOR_0`) | Few draw calls, crisp colours, small files |
 
 ---
 

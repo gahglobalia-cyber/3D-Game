@@ -202,7 +202,10 @@ Landscape માં કૅમેરા 6.4 મીટર ઊંચાઈ બત�
 
 - **માપેલું:** Samsung Galaxy A21s (2020 નો સસ્તો ફોન) પર development bundle સાથે રમતી વખતે આશરે 50 FPS.
   દર frame એ game logic આશરે 3 ms અને render આશરે 8 ms લે છે. Release build માં JS હજી ઝડપી ચાલવી જોઈએ (હજી માપ્યું નથી).
-- **ઓછા draw calls:** આશરે 15 draw calls અને 48 હજાર triangles.
+- **ઓછા draw calls:** આશરે 15 draw calls. ઉપરનું 50 FPS નું માપ જૂના (flat) characters સાથે હતું, ત્યારે આશરે 48 હજાર triangles હતા.
+  - હવે બંને characters smooth style માં છે (`ref/chai_commander_smooth.glb` જેવા), તેથી મેદાનમાં કુલ આશરે 88 હજાર triangles છે.
+  - નવા characters સાથે ફોન પર FPS હજી ફરી માપવાનું બાકી છે.
+  - જો ધીમું લાગે, તો `geo.py` માં `GAME_CUTS = 0` કરીને `./build_characters.sh game` ચલાવો. એથી smooth shading અને AO રહે છે, પણ triangles ઓછા થાય છે.
   - દરેક environment GLB એક જ mesh છે.
   - દરેક character એક skinned mesh વત્તા તીર છે.
   - બધાં વાદળ એક જ geometry માં જોડ્યાં છે.
@@ -275,8 +278,8 @@ Characters ની પૂરી વિગત (અંગ્રેજીમાં):
 
 | ફાઇલ | સાઇઝ | Triangles | નોંધ |
 |---|---|---|---|
-| `3d/characters/chai_commander.glb` | 1.5 MB | 8,018 | 38 bones, 22 animations, કેસરી જેકેટ |
-| `3d/characters/captain_curly.glb` | 1.5 MB | 8,302 | એ જ rig અને 22 animations, polo shirt + jeans |
+| `3d/characters/chai_commander.glb` | 2.2 MB | 31,880 | 38 bones, 22 animations, કેસરી જેકેટ, smooth style |
+| `3d/characters/captain_curly.glb` | 2.1 MB | 32,664 | એ જ rig અને 22 animations, polo shirt + jeans, smooth style |
 | `3d/weapons/wooden_bow.glb` | 41 KB | 1,104 | 2-bone rig (ધનુષ્ય + દોરી) |
 | `3d/weapons/arrow.glb` | 13 KB | 400 | ઊડતું તીર |
 | `3d/weapons/quiver.glb` | 25 KB | 948 | ભાથો (જમીનમાં ખોસેલો દેખાય છે) |
@@ -290,7 +293,14 @@ Characters ની પૂરી વિગત (અંગ્રેજીમાં):
 | `2d/<id>/portrait.png` | - | - | Home સ્ક્રીન પર તીરંદાજ પસંદગીનું ચિત્ર |
 | `ui/home_hero.jpg` | - | - | Home સ્ક્રીનનું ચિત્ર |
 
-આખા મેદાનમાં કુલ આશરે 39.5 હજાર triangles છે. વિગત `assets/3d/assets_report.json` માં છે.
+આખા મેદાનમાં કુલ આશરે 87.7 હજાર triangles છે. વિગત `assets/3d/assets_report.json` માં છે.
+
+**Smooth style:** બંને તીરંદાજ હવે `ref/chai_commander_smooth.glb` જેવા દેખાય છે.
+- દરેક ભાગ ગોળ અને લીસો (smooth) છે.
+- હાથ અને પગ કોણી/ઘૂંટણ પર એક જ ટ્યુબની જેમ વળે છે.
+- ખૂણામાં હળવો પડછાયો (ambient occlusion) vertex colour માં bake થયેલો છે.
+
+Blender માં આ કામ `geo.finish_style()` કરે છે. Master ફાઇલોમાં 2 subdivision cuts છે (reference જેવું), અને ગેમની GLB માં 1 cut છે, જેથી ફોન પર ઝડપ જળવાય.
 
 ---
 
