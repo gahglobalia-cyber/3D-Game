@@ -1,0 +1,181 @@
+{
+  "character": "Narendra Modi (cartoon)",
+  "id": "modi_character",
+  "rig": "Modi_Rig",
+  "units": "meters",
+  "height_m": 1.7,
+  "rest_pose": "A-pose",
+  "forward_blender": "-Y",
+  "up_blender": "+Z",
+  "forward_gltf": "+Z",
+  "fps": 24,
+  "bones": [
+    "root",
+    "hips",
+    "spine",
+    "chest",
+    "neck",
+    "head",
+    "jaw",
+    "brow_L",
+    "mouth_L",
+    "brow_R",
+    "mouth_R",
+    "shoulder_L",
+    "upper_arm_L",
+    "forearm_L",
+    "hand_L",
+    "thumb_01_L",
+    "thumb_02_L",
+    "thumb_03_L",
+    "index_01_L",
+    "index_02_L",
+    "index_03_L",
+    "middle_01_L",
+    "middle_02_L",
+    "middle_03_L",
+    "ring_01_L",
+    "ring_02_L",
+    "ring_03_L",
+    "pinky_01_L",
+    "pinky_02_L",
+    "pinky_03_L",
+    "shoulder_R",
+    "upper_arm_R",
+    "forearm_R",
+    "hand_R",
+    "thumb_01_R",
+    "thumb_02_R",
+    "thumb_03_R",
+    "index_01_R",
+    "index_02_R",
+    "index_03_R",
+    "middle_01_R",
+    "middle_02_R",
+    "middle_03_R",
+    "ring_01_R",
+    "ring_02_R",
+    "ring_03_R",
+    "pinky_01_R",
+    "pinky_02_R",
+    "pinky_03_R",
+    "thigh_L",
+    "shin_L",
+    "foot_L",
+    "toe_L",
+    "thigh_R",
+    "shin_R",
+    "foot_R",
+    "toe_R"
+  ],
+  "bone_count": 57,
+  "fingers": "5 per hand, 3 joints each (thumb/index/middle/ring/pinky_01..03_L/R)",
+  "face_rig": [
+    "jaw",
+    "brow_L",
+    "brow_R",
+    "mouth_L",
+    "mouth_R"
+  ],
+  "objects": [
+    "Beard",
+    "Body",
+    "Churidar",
+    "Eyebrows",
+    "Eyes",
+    "Glasses",
+    "Hair",
+    "Head",
+    "Jacket",
+    "Kurta",
+    "Lapel_Pin",
+    "Mouth",
+    "Sandals"
+  ],
+  "materials": [
+    "Modi_Skin",
+    "Modi_Cloth",
+    "Modi_Leather",
+    "Modi_Hair",
+    "Modi_Gloss",
+    "Modi_Metal"
+  ],
+  "textures": [
+    "textures/modi_skin.png",
+    "textures/modi_cloth.png",
+    "textures/modi_leather.png",
+    "textures/modi_hair.png",
+    "textures/modi_palette.png (FBX)"
+  ],
+  "animations": [
+    {
+      "name": "A_Pose",
+      "frames": 2,
+      "duration_s": 0.042,
+      "loop": false
+    },
+    {
+      "name": "Idle",
+      "frames": 49,
+      "duration_s": 2.0,
+      "loop": true
+    },
+    {
+      "name": "Walk",
+      "frames": 25,
+      "duration_s": 1.0,
+      "loop": true
+    },
+    {
+      "name": "Talk",
+      "frames": 49,
+      "duration_s": 2.0,
+      "loop": true
+    },
+    {
+      "name": "Wave",
+      "frames": 49,
+      "duration_s": 2.0,
+      "loop": false
+    },
+    {
+      "name": "Namaste",
+      "frames": 57,
+      "duration_s": 2.333,
+      "loop": false
+    },
+    {
+      "name": "Greeting",
+      "frames": 49,
+      "duration_s": 2.0,
+      "loop": true
+    },
+    {
+      "name": "Face_Expressions",
+      "frames": 65,
+      "duration_s": 2.667,
+      "loop": true
+    }
+  ],
+  "triangles": {
+    "per_object": {
+      "Head": 44432,
+      "Eyes": 10704,
+      "Eyebrows": 2496,
+      "Mouth": 3504,
+      "Hair": 28032,
+      "Beard": 12032,
+      "Glasses": 582,
+      "Body": 27328,
+      "Kurta": 31212,
+      "Jacket": 25956,
+      "Lapel_Pin": 576,
+      "Churidar": 13176,
+      "Sandals": 4160
+    },
+    "total": 204190
+  },
+  "style": "caricature cartoon after ref/elder_character_project/elder_character.blend: big head, big eyes, open grin, big ears; per-surface materials with detail textures; colour x AO in COLOR_0",
+  "reference": "ref/elder_character_project/elder_character.blend",
+  "note": "Standalone model. Not part of the archery battle."
+}

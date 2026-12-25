@@ -1,0 +1,24 @@
+Modi cartoon model - verification
+============================================================
+modi_character.glb: 12.5 MB | meshes 13 | bones 57 | actions 8 | tris 204190 | materials 6 | textures 4 | unweighted verts 0 | height 1.699 | vertex AO yes
+  jacket COLOR_0 mean (linear) r 0.51 g 0.16 b 0.03
+  materials: Modi_Cloth, Modi_Gloss, Modi_Hair, Modi_Leather, Modi_Metal, Modi_Skin
+  objects: Beard, Body, Churidar, Eyebrows, Eyes, Glasses, Hair, Head, Jacket, Kurta, Lapel_Pin, Mouth, Sandals
+  actions: A_Pose, Face_Expressions, Greeting, Idle, Namaste, Talk, Walk, Wave
+modi_character_mobile.glb: 4.7 MB | meshes 13 | bones 57 | actions 8 | tris 65274 | materials 6 | textures 4 | unweighted verts 0 | height 1.699 | vertex AO yes
+  jacket COLOR_0 mean (linear) r 0.51 g 0.16 b 0.03
+  materials: Modi_Cloth, Modi_Gloss, Modi_Hair, Modi_Leather, Modi_Metal, Modi_Skin
+  objects: Beard, Body, Churidar, Eyebrows, Eyes, Glasses, Hair, Head, Jacket, Kurta, Lapel_Pin, Mouth, Sandals
+  actions: A_Pose, Face_Expressions, Greeting, Idle, Namaste, Talk, Walk, Wave
+modi_character.fbx: 10.2 MB | meshes 13 | bones 57 | actions 8 | tris 204190 | materials 6 | textures 1 | unweighted verts 0 | height 1.700 | vertex AO yes
+mesh quality: OK (no loose vertices, zero-area faces or NaN)
+A_Pose            frames   2 | max joint gap 0.000 mm | lowest sole +0.00 cm | OK
+Face_Expressions  frames  65 | max joint gap 0.000 mm | lowest sole +0.00 cm | OK
+Greeting          frames  49 | max joint gap 0.000 mm | lowest sole +0.00 cm | OK
+Idle              frames  49 | max joint gap 0.000 mm | lowest sole +0.00 cm | OK
+Namaste           frames  57 | max joint gap 0.000 mm | lowest sole +0.00 cm | OK
+Talk              frames  49 | max joint gap 0.000 mm | lowest sole +0.00 cm | OK
+Walk              frames  25 | max joint gap 0.000 mm | lowest sole +0.00 cm | OK
+Wave              frames  49 | max joint gap 0.000 mm | lowest sole +0.00 cm | OK
+============================================================
+RESULT: PASS
